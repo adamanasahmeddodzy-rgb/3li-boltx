@@ -452,7 +452,7 @@ if(clipsRail){
 (()=>{
  const byId=id=>document.getElementById(id);
  const audio=byId('backgroundMusic'), gate=byId('experienceGate');
- let tracks=[{"name":"MARWAN PABLO - RHLFRE [Ft. Xander Ghost]","url":"audio/track01.mp3"},{"name":"Track 2","url":"audio/track02.mp3"},{"name":"الوقت الضايع — Lege-C","url":"audio/track03.mp3"},{"name":"عالم كدابة — Lege-C","url":"audio/track04.mp3"},{"name":"النية — Lege-C","url":"audio/track05.mp3"},{"name":"Track 6","url":"audio/track06.mp3"},{"name":"ديناميت - مع مولوتوف — Marwan Pablo","url":"audio/track07.mp3"},{"name":"KAYAN – 10 MONTHS — KAYAN","url":"audio/track08.mp3"}], trackIndex=0, currentObjectUrl=null;
+ let tracks=[{"name":"روح الفريق — Marwan Pablo","url":"track01.mp3"},{"name":"Track 2","url":"track02.mp3"},{"name":"الوقت الضايع — Lege-C","url":"track03.mp3"},{"name":"عالم كدابة — Lege-C","url":"track04.mp3"},{"name":"النية — Lege-C","url":"track05.mp3"},{"name":"Track 6","url":"track06.mp3"},{"name":"ديناميت - مع مولوتوف — Marwan Pablo","url":"track07.mp3"},{"name":"KAYAN – 10 MONTHS — KAYAN","url":"track08.mp3"}], trackIndex=0, currentObjectUrl=null;
  const saved=(()=>{
   try{return JSON.parse(localStorage.getItem('boltxExperience')||'{}')}catch(e){return {}}
  })();
