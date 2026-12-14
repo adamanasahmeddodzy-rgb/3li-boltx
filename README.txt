@@ -1,0 +1,1 @@
+3LI BOLTX website with built-in music playlist\nIMPORTANT: Extract the ZIP completely, then open index.html. Keep the audio folder beside index.html.\nChoose songs from the dropdown in the music player. Playback starts after a click due to browser autoplay restrictions.\n
