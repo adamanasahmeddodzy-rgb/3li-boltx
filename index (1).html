@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#06040d">
+<title>3LI BOLTX — Leading the Community</title>
+<style>
+:root{--bg:#06040d;--panel:#100b1b;--panel2:#171024;--purple:#a855f7;--green:#53FC18;--text:#f7f2ff;--muted:#a99bb8;--line:#ffffff1c;--glow:0 0 30px #a855f744}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:radial-gradient(ellipse at 50% 20%,#1a0e29 0,#06040d 42%,#070604 100%);color:var(--text);font-family:Arial,"Segoe UI",sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}#stars{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}.wrap{width:min(1120px,calc(100% - 38px));margin:auto}
+header{height:72px;position:sticky;top:0;z-index:30;background:#06040de8;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:15px}.logo{font-weight:1000;letter-spacing:2px;color:var(--purple);font-size:1rem}.logo span{color:var(--green)}.navlinks{display:flex;gap:22px;font-size:.77rem;color:#c8b4dd}.navlinks a:hover{color:var(--purple)}.navright{display:flex;gap:8px;align-items:center}.btn,.mini{border:1px solid var(--line);background:linear-gradient(180deg,#21102f,#100b1b);color:var(--purple);padding:10px 14px;border-radius:7px;font-weight:800;font-size:.75rem;transition:.2s}.btn:hover,.mini:hover{border-color:var(--purple);box-shadow:0 0 18px #a855f733;transform:translateY(-2px)}.gold{background:linear-gradient(180deg,#c084fc,#7e22ce);color:#100b1b;border-color:#a855f7}.green{color:var(--green)}.lang{min-width:42px}.hero{min-height:660px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:70px 0 60px;position:relative}.hero:before{content:"";position:absolute;width:470px;height:470px;border-radius:50%;background:#d6a53a0b;filter:blur(35px);z-index:-1}.avatarframe{width:244px;aspect-ratio:1;border:1px solid #a855f7;border-radius:13px;padding:8px;background:linear-gradient(145deg,#21102f,#06040d);box-shadow:0 0 35px #a855f720,0 0 0 4px #a855f712;position:relative}.avatarframe:before,.avatarframe:after{content:"";position:absolute;width:22px;height:22px;border-color:var(--purple);border-style:solid}.avatarframe:before{top:-5px;left:-5px;border-width:1px 0 0 1px}.avatarframe:after{bottom:-5px;right:-5px;border-width:0 1px 1px 0}.avatarframe img{width:100%;height:100%;object-fit:cover;border-radius:8px;background:#141006}.hero h1{font-size:clamp(3.2rem,8vw,5.9rem);letter-spacing:4px;margin:24px 0 5px;color:var(--purple);font-weight:1000;text-shadow:0 2px 25px #a855f735}.sub{color:#c084fc;letter-spacing:3px;font-size:.72rem;font-weight:900}.tagline{font-size:.95rem;color:#c8b4dd;margin:14px 0 23px}.heroactions{display:flex;gap:9px;justify-content:center;flex-wrap:wrap}.socialproof{margin-top:20px;color:#a99bb8;font-size:.72rem}.section{padding:80px 0}.heading{text-align:center;margin-bottom:30px}.kicker{font-size:.65rem;color:var(--purple);letter-spacing:3px;font-weight:900}.heading h2{font-size:clamp(1.8rem,4vw,2.8rem);margin:10px 0;color:var(--purple);letter-spacing:1px}.heading p{color:var(--muted);font-size:.85rem;line-height:1.8}.goldline{height:1px;width:70px;background:var(--purple);margin:15px auto}
+.banner{border-block:1px solid var(--line);padding:28px 0;text-align:center;background:linear-gradient(90deg,transparent,#a855f710,transparent);font-weight:1000;font-size:clamp(1.1rem,3vw,1.8rem);letter-spacing:4px;color:var(--purple)}
+.channels{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.channel{border:1px solid var(--line);background:linear-gradient(120deg,#171024,#0d0b06);border-radius:8px;padding:17px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:80px;transition:.22s}.channel:hover{transform:translateY(-3px);border-color:#a855f7;box-shadow:var(--glow)}.channelleft{display:flex;align-items:center;gap:13px}.channelicon{width:38px;height:38px;border:1px solid #a855f766;border-radius:7px;display:grid;place-items:center;color:var(--purple);font-weight:900}.channel b{font-size:.86rem}.channel small{display:block;color:var(--muted);font-size:.68rem;margin-top:5px}.arrow{color:var(--purple)}
+.kickbox{margin-top:18px;border:1px solid var(--line);padding:12px;border-radius:9px;background:#100b1b}.kickbox iframe{width:100%;aspect-ratio:16/7;border:0;background:#000;border-radius:5px}.kickboxfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 3px 2px}.kickboxfoot p{margin:4px 0 0;color:var(--muted);font-size:.72rem}
+.clips{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.clip{border:1px solid var(--line);background:#100b1b;padding:10px;border-radius:8px;transition:.2s}.clip:hover{border-color:var(--purple);transform:translateY(-4px)}.clipart{height:135px;border-radius:5px;background:radial-gradient(circle at 50% 45%,#a855f744,transparent 60%),linear-gradient(135deg,#21102f,#06040d);display:grid;place-items:center;font-size:2rem;color:var(--purple)}.clip h3{font-size:.85rem;margin:12px 3px 5px}.clip p{font-size:.7rem;color:var(--muted);margin:0 3px 9px}
+.precinct{border:1px solid var(--line);border-radius:10px;padding:12px;background:#0d0a05}.precinct img{width:100%;max-height:280px;object-fit:cover;border-radius:6px;display:block}.precinct .caption{text-align:center;color:var(--purple);font-weight:900;letter-spacing:3px;padding:15px}
+.about{display:grid;grid-template-columns:230px 1fr;gap:30px;align-items:center}.about img{width:100%;border:1px solid var(--purple);border-radius:9px;padding:5px;background:#171024}.aboutcopy h3{color:var(--purple);font-size:1.6rem;margin:0 0 10px}.aboutcopy p{color:#b9a6ce;line-height:2;font-size:.88rem}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:22px}.stat{border:1px solid var(--line);border-radius:7px;background:#100b1b;padding:15px;text-align:center}.stat b{display:block;color:var(--purple);font-size:1.35rem}.stat span{color:var(--muted);font-size:.62rem}
+.community{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.communitycard{border:1px solid var(--line);background:linear-gradient(130deg,#171024,#100b1b);padding:23px;border-radius:8px;display:flex;justify-content:space-between;align-items:center}.communitycard h3{margin:0;color:var(--purple);font-size:1.1rem}.communitycard p{color:var(--muted);font-size:.75rem;margin:7px 0 0}
+.marquee{overflow:hidden;white-space:nowrap;border-block:1px solid var(--line);padding:15px 0;color:#a855f7;font-size:.7rem;letter-spacing:4px}.marquee span{display:inline-block;animation:scroll 24s linear infinite}@keyframes scroll{to{transform:translateX(50%)}}
+footer{border-top:1px solid var(--line);padding:25px 0;text-align:center;color:#8f7da4;font-size:.7rem}
+.floatcustom{position:fixed;left:18px;bottom:18px;z-index:35;width:42px;height:42px;border-radius:50%;border:1px solid var(--purple);background:#171106;color:var(--purple);box-shadow:0 0 20px #a855f722;font-size:1.1rem}.custompanel{position:fixed;left:18px;bottom:70px;width:260px;z-index:36;background:#100b1b;border:1px solid #b98d3b88;border-radius:9px;padding:17px;box-shadow:0 15px 50px #000b;display:none}.custompanel.open{display:block}.custompanel h3{margin:0 0 12px;color:var(--purple);font-size:.9rem}.field{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line);font-size:.73rem;color:#c8b4dd;gap:10px}.field input[type=color]{width:42px;height:27px;border:0;background:none}.field select{background:#21102f;color:#f5edda;border:1px solid var(--line);padding:6px;border-radius:4px}.field input[type=checkbox]{accent-color:var(--purple)}
+.modal{position:fixed;inset:0;background:#000c;z-index:60;display:none;place-items:center;padding:20px}.modal.open{display:grid}.modalbox{width:min(650px,100%);background:#100b1b;border:1px solid var(--purple);border-radius:9px;padding:18px}.modalhead{display:flex;justify-content:space-between;align-items:center;color:var(--purple)}.modalhead button{background:none;border:0;color:var(--purple);font-size:1.5rem}.modal iframe{width:100%;aspect-ratio:16/9;border:0;margin-top:12px}.toast{position:fixed;bottom:22px;right:50%;transform:translate(50%,20px);background:var(--purple);color:#100b1b;padding:10px 17px;border-radius:5px;opacity:0;transition:.2s;z-index:90;font-weight:900;font-size:.75rem}.toast.show{opacity:1;transform:translate(50%,0)}
+
+.status-section{padding:12px 0 48px;position:relative;z-index:2}
+.status-top{display:flex;justify-content:center;align-items:center;gap:9px;color:var(--green);font-size:.68rem;font-weight:900;letter-spacing:2px;margin-bottom:13px}
+.status-dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 13px var(--green);display:inline-block}
+.status-card{display:flex;align-items:center;justify-content:center;gap:20px;padding:25px;border:1px solid #a855f755;border-radius:12px;background:radial-gradient(ellipse at 15% 50%,#a855f71c,transparent 50%),linear-gradient(120deg,#171024,#0b0811);box-shadow:0 12px 35px #0005;text-align:left}
+.status-emblem{width:66px;height:66px;flex:0 0 66px;border:1px solid var(--green);border-radius:50%;display:grid;place-items:center;color:var(--green);font-size:2rem;box-shadow:0 0 22px #53fc1822}
+.status-label{font-size:.62rem;letter-spacing:3px;color:var(--green);font-weight:900}
+.status-card h2{font-size:clamp(1.3rem,3vw,2rem);margin:6px 0;color:var(--text)}
+.status-card p{font-size:.8rem;color:var(--muted);line-height:1.8;margin:0 0 13px}
+.precinct{overflow:hidden}
+.precinct-scene{height:300px;position:relative;overflow:hidden;border-radius:7px;background:radial-gradient(ellipse at 50% 115%,#a855f755,transparent 48%),linear-gradient(180deg,#09070e 0%,#171024 55%,#08060c 100%);display:flex;align-items:center;justify-content:center;isolation:isolate}
+.precinct-scene:before{content:"";position:absolute;inset:auto 0 0;height:34%;background:repeating-linear-gradient(90deg,#ffffff0b 0 2px,transparent 2px 70px),linear-gradient(0deg,#050408,#171024);border-top:1px solid #a855f744;z-index:-1}
+.scene-beam{position:absolute;width:38%;height:150%;top:-25%;filter:blur(22px);opacity:.18;transform:rotate(25deg);z-index:-1}
+.beam-left{left:8%;background:var(--purple)}.beam-right{right:8%;background:var(--green);transform:rotate(-25deg)}
+.scene-building{position:absolute;left:7%;top:22%;width:25%;height:55%;border:1px solid #ffffff25;background:linear-gradient(135deg,#282033,#09070d);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;box-shadow:0 0 30px #0008;color:#e9d5ff;transform:perspective(500px) rotateY(9deg)}
+.scene-building span{font-size:.7rem;letter-spacing:4px;color:var(--green)}.scene-building b{font-size:1.15rem;letter-spacing:2px}.scene-building small{font-size:.48rem;color:#b7a5c9;letter-spacing:2px}
+.scene-badge{position:absolute;right:12%;top:16%;width:70px;height:82px;clip-path:polygon(50% 0,95% 18%,85% 78%,50% 100%,15% 78%,5% 18%);background:linear-gradient(145deg,var(--green),#187d10);color:#080b06;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:1.5rem;font-weight:1000;filter:drop-shadow(0 0 15px #53fc1855)}
+.scene-badge small{font-size:.48rem;letter-spacing:2px}
+.scene-title{position:relative;text-align:center;padding:20px 28px;border:1px solid #a855f766;background:#09070dcc;box-shadow:0 0 35px #0009;backdrop-filter:blur(5px)}
+.scene-title span{display:block;color:var(--green);font-size:.72rem;letter-spacing:5px;font-weight:900}
+.scene-title b{display:block;color:#fff;font-size:clamp(1.25rem,4vw,2.6rem);letter-spacing:2px;margin:7px 0;text-shadow:0 0 18px #a855f7aa}
+.scene-title small{color:#c4b2d6;font-size:.6rem;letter-spacing:3px}
+@media(max-width:600px){.status-card{align-items:flex-start;padding:18px;gap:13px}.status-emblem{width:48px;height:48px;flex-basis:48px;font-size:1.4rem}.precinct-scene{height:220px}.scene-building{left:3%;width:27%}.scene-badge{right:5%;width:55px;height:66px}.scene-title{padding:14px 12px}.scene-title span{letter-spacing:3px}}
+
+@media(max-width:760px){.navlinks{display:none}.hero{min-height:590px}.avatarframe{width:205px}.channels{grid-template-columns:1fr}.clips{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr;text-align:center}.about img{width:180px;margin:auto}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.wrap{width:calc(100% - 26px)}header{height:62px}.navright .btn{padding:8px;font-size:.65rem}.hero h1{font-size:3.1rem;letter-spacing:2px}.clips,.community{grid-template-columns:1fr}.section{padding:60px 0}.kickbox iframe{aspect-ratio:16/9}.kickboxfoot{align-items:flex-start;flex-direction:column}}
+
+#stars{z-index:0}#mouseTrail{position:fixed;inset:0;width:100%;height:100%;z-index:25;pointer-events:none}
+body>*:not(#stars):not(#mouseTrail){position:relative;z-index:1}
+#mouseTrail{position:fixed!important;z-index:25!important}
+.hero:before{background:#a855f710}
+.btn,.mini{color:#e9d5ff;border-color:#a855f755}
+.gold{background:linear-gradient(135deg,#a855f7,#7e22ce);color:#fff;border-color:#c084fc}
+.gold:hover{box-shadow:0 0 24px #a855f766}
+.banner{color:#c084fc;background:linear-gradient(90deg,transparent,#a855f71a,transparent)}
+.channelicon{color:#c084fc;border-color:#a855f766}
+.arrow,.sub,.heading h2,.aboutcopy h3,.communitycard h3{color:#c084fc}
+.stat b{color:#53FC18}
+.marquee{color:#53FC18}
+.clips-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.clip-embed,.tiktok-wrap{background:linear-gradient(145deg,#171024,#100b1b);border:1px solid #a855f755;border-radius:12px;padding:12px;overflow:hidden;box-shadow:0 0 25px #a855f710}
+.clip-title{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:4px 3px 12px}
+.clip-title b{color:#e9d5ff}.clip-title span,.clip-note,.tiktok-head span{font-size:.72rem;color:var(--muted)}
+.clip-embed iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:8px;background:#000}
+.tiktok-wrap{margin-top:18px}.tiktok-head{display:flex;justify-content:space-between;gap:10px;padding:6px 4px 14px;color:#e9d5ff}
+.clip-note{text-align:center;margin-top:15px}
+.kicker{color:#53FC18}.green{color:#53FC18}
+@media(max-width:760px){.clips-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.clips-grid{grid-template-columns:1fr}}
+
+
+/* Reference-inspired motion layer: neon aura, orbit geometry and cinematic reveals */
+.scroll-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--purple),var(--green));z-index:100;box-shadow:0 0 12px var(--purple)}
+.hero{isolation:isolate;overflow:visible}
+.hero-orbit{position:absolute;left:50%;top:47%;width:min(590px,94vw);aspect-ratio:1;transform:translate(-50%,-50%);z-index:-1;pointer-events:none}
+.orbit-ring{position:absolute;inset:7%;border:1px solid #a855f72b;border-radius:50%;box-shadow:inset 0 0 35px #a855f70a,0 0 35px #a855f70a}
+.ring-one{animation:orbitSpin 34s linear infinite;border-style:dashed}
+.ring-two{inset:15%;border-color:#53fc1825;animation:orbitSpin 26s linear infinite reverse}
+.ring-three{inset:25%;border:1px solid #c084fc22;animation:orbitPulse 5s ease-in-out infinite}
+.orbit-core{position:absolute;inset:31%;border-radius:50%;background:radial-gradient(circle,#a855f71c 0,#a855f70b 45%,transparent 72%);filter:blur(15px);animation:coreBreathe 4s ease-in-out infinite}
+.orbit-dot{position:absolute;width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 14px var(--green)}
+.dot-one{top:14%;left:48%;animation:dotBlink 2.4s infinite}
+.dot-two{right:13%;top:51%;background:var(--purple);box-shadow:0 0 14px var(--purple);animation:dotBlink 3s .4s infinite}
+.dot-three{bottom:15%;left:29%;animation:dotBlink 2.8s .8s infinite}
+.dot-four{top:32%;left:13%;background:var(--purple);box-shadow:0 0 14px var(--purple);animation:dotBlink 2.2s 1s infinite}
+.hero-glow{position:absolute;left:50%;top:39%;width:320px;height:320px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,#a855f72b 0, #a855f710 42%,transparent 72%);filter:blur(12px);z-index:-1;animation:heroGlow 5s ease-in-out infinite}
+.avatarframe{z-index:1;border-radius:16px;border-color:#c084fc88;box-shadow:0 0 22px #a855f755,0 0 55px #a855f72a,0 0 0 9px #a855f710,0 0 0 18px #53fc1808;animation:avatarFloat 5s ease-in-out infinite,avatarShine 4s ease-in-out infinite}
+.avatarframe:before,.avatarframe:after{width:34px;height:34px;border-color:var(--green);filter:drop-shadow(0 0 7px var(--green));animation:cornerGlow 3s ease-in-out infinite alternate}
+.avatarframe:after{animation-delay:1.5s}
+.avatarframe img{transition:transform .65s cubic-bezier(.2,.8,.2,1),filter .65s}
+.avatarframe:hover img{transform:scale(1.045);filter:saturate(1.16)}
+.hero h1{animation:heroTextIn .9s .15s both}
+.hero .sub{animation:heroTextIn .9s .28s both}
+.hero .tagline{animation:heroTextIn .9s .4s both}
+.hero .heroactions{animation:heroTextIn .9s .52s both}
+.hero .socialproof{animation:heroTextIn .9s .65s both}
+.btn,.mini{position:relative;overflow:hidden}
+.btn:after,.mini:after{content:"";position:absolute;top:-120%;left:-45%;width:35%;height:340%;transform:rotate(25deg);background:linear-gradient(90deg,transparent,#ffffff35,transparent);transition:left .65s}
+.btn:hover:after,.mini:hover:after{left:125%}
+.channel,.clip-embed,.communitycard,.stat,.status-card,.precinct,.kickbox{transform:translateZ(0);transition:border-color .3s,box-shadow .3s,transform .3s,background .3s}
+.channel:hover,.clip-embed:hover,.communitycard:hover,.stat:hover{transform:translateY(-6px);box-shadow:0 14px 34px #a855f71c,0 0 0 1px #a855f72a}
+.channelicon{transition:transform .35s,background .35s,box-shadow .35s}
+.channel:hover .channelicon{transform:rotate(-8deg) scale(1.12);background:#a855f71c;box-shadow:0 0 18px #a855f733}
+.heading .goldline{position:relative;overflow:hidden}
+.heading .goldline:after{content:"";display:block;width:35%;height:100%;background:var(--green);box-shadow:0 0 12px var(--green);animation:lineTravel 3s ease-in-out infinite}
+.status-dot{animation:dotBlink 1.7s ease-in-out infinite}
+.status-emblem{animation:emblemFloat 4s ease-in-out infinite}
+.precinct-scene:after{content:"";position:absolute;inset:-40% -20%;background:linear-gradient(110deg,transparent 42%,#ffffff0c 50%,transparent 58%);animation:sceneSweep 8s ease-in-out infinite;pointer-events:none}
+.scene-title{animation:titlePulse 5s ease-in-out infinite}
+.scene-badge{animation:badgeFloat 4s ease-in-out infinite}
+.marquee span{will-change:transform}
+.tiktok-wrap{border:1px solid #a855f733;border-radius:12px;padding:18px;background:linear-gradient(135deg,#a855f70c,#53fc1805,#100b1b);box-shadow:0 10px 35px #0004}
+.about img{box-shadow:0 0 28px #a855f72b,8px 8px 0 #53fc1810;transition:transform .4s,box-shadow .4s}
+.about img:hover{transform:translateY(-5px) rotate(1deg);box-shadow:0 0 38px #a855f755,8px 8px 0 #53fc1820}
+.floatcustom{animation:customFloat 4s ease-in-out infinite}
+.will-reveal{opacity:0;transform:translateY(28px) scale(.985);filter:blur(4px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.75,.2,1),filter .8s ease}
+.will-reveal.is-visible{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}
+@keyframes orbitSpin{to{transform:rotate(360deg)}}
+@keyframes orbitPulse{0%,100%{opacity:.45;transform:scale(.97)}50%{opacity:1;transform:scale(1.03)}}
+@keyframes coreBreathe{0%,100%{opacity:.55;transform:scale(.88)}50%{opacity:1;transform:scale(1.12)}}
+@keyframes heroGlow{0%,100%{opacity:.65;transform:translate(-50%,-50%) scale(.88)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.13)}}
+@keyframes avatarFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes avatarShine{0%,100%{box-shadow:0 0 22px #a855f755,0 0 55px #a855f72a,0 0 0 9px #a855f710,0 0 0 18px #53fc1808}50%{box-shadow:0 0 35px #a855f788,0 0 75px #a855f744,0 0 0 9px #a855f718,0 0 0 18px #53fc1810}}
+@keyframes cornerGlow{from{opacity:.55}to{opacity:1}}
+@keyframes heroTextIn{from{opacity:0;transform:translateY(18px);filter:blur(5px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@keyframes dotBlink{0%,100%{opacity:.35;transform:scale(.75)}50%{opacity:1;transform:scale(1.35)}}
+@keyframes lineTravel{0%{transform:translateX(-110%)}100%{transform:translateX(310%)}}
+@keyframes emblemFloat{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-5px) rotate(4deg)}}
+@keyframes sceneSweep{0%,35%{transform:translateX(-65%)}75%,100%{transform:translateX(65%)}}
+@keyframes titlePulse{0%,100%{box-shadow:0 0 25px #a855f71a}50%{box-shadow:0 0 40px #a855f744}}
+@keyframes badgeFloat{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-8px) rotate(3deg)}}
+@keyframes customFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media(max-width:600px){.hero-orbit{width:108vw;top:42%}.hero-glow{width:245px;height:245px}.avatarframe{width:205px}.will-reveal{transform:translateY(18px)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.will-reveal{opacity:1;transform:none;filter:none}}
+
+
+.clip-link{display:block;color:inherit;text-decoration:none;cursor:pointer}
+.clip-cover{height:180px;position:relative;display:grid;place-items:center;overflow:hidden;border-radius:8px;background:#0a0710;border:1px solid #a855f733;isolation:isolate}
+.clip-cover:before,.clip-cover:after{content:"";position:absolute;inset:-30%;z-index:-1;transition:transform .6s}
+.cover-one:before{background:radial-gradient(ellipse at 30% 45%,#a855f788,transparent 45%),linear-gradient(135deg,#130b20,#06040d)}
+.cover-two:before{background:radial-gradient(ellipse at 70% 45%,#53fc1866,transparent 45%),linear-gradient(135deg,#07120c,#06040d)}
+.cover-three:before{background:radial-gradient(ellipse at 50% 40%,#a855f766,transparent 42%),linear-gradient(135deg,#171024,#06040d)}
+.clip-cover:after{inset:0;background:linear-gradient(115deg,transparent 25%,#ffffff12 50%,transparent 75%);transform:translateX(-110%);z-index:0}
+.clip-link:hover .clip-cover:after{transform:translateX(110%)}.clip-link:hover .clip-cover:before{transform:scale(1.12) rotate(3deg)}
+.clip-play{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;padding-left:4px;color:#09060e;background:linear-gradient(135deg,var(--green),#b7ff8d);box-shadow:0 0 0 8px #53fc1820,0 0 28px #53fc1870;font-size:1.3rem;transition:transform .3s,box-shadow .3s}
+.clip-link:hover .clip-play{transform:scale(1.13);box-shadow:0 0 0 13px #53fc1820,0 0 42px #53fc18aa}
+.clip-kick{position:absolute;top:12px;left:12px;padding:5px 8px;border:1px solid #a855f777;border-radius:4px;background:#09060dbb;color:#d8b4fe;font-size:.55rem;font-weight:900;letter-spacing:2px}
+.clip-title{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:13px 2px 8px}.clip-title b{font-size:.9rem}.clip-title span{font-size:.65rem;color:var(--muted)}
+.clip-open{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #a855f72b;padding:10px 2px 2px;color:var(--green);font-size:.7rem;font-weight:800}.clip-open span{font-size:1rem}
+@media(max-width:520px){.clip-cover{height:165px}}
+
+
+/* BOLTX featured clips carousel */
+.clips-panel{border:1px solid #a855f744;border-radius:22px;padding:24px;background:linear-gradient(135deg,#120b1d 0%,#0b0911 70%,#10170f 100%);box-shadow:0 18px 55px #0007, inset 0 1px #ffffff08;overflow:hidden}
+.clips-panel-head{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:22px}
+.clips-brand{display:flex;align-items:center;gap:13px}.kick-mark{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--green);color:#071007;font-size:1.6rem;font-weight:1000;box-shadow:0 0 25px #53fc1840}
+.clips-brand b{display:block;font-size:.9rem;letter-spacing:.5px}.clips-brand small{display:block;color:var(--muted);font-size:.68rem;margin-top:5px}
+.clips-controls{display:flex;align-items:center;gap:9px}.clips-status{font-size:.62rem;color:#d8b4fe;border:1px solid #a855f755;background:#a855f711;border-radius:30px;padding:9px 12px}.clips-status i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green);margin-right:6px}
+.clip-arrow{width:40px;height:40px;border-radius:50%;border:1px solid #a855f744;background:#ffffff08;color:#eee;cursor:pointer;font-size:1.15rem;transition:.25s}.clip-arrow:hover{border-color:var(--green);color:var(--green);box-shadow:0 0 18px #53fc1830;transform:translateY(-2px)}
+.clips-rail{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 32px)/3);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:2px 2px 13px;scrollbar-width:thin;scrollbar-color:#a855f7 #21182a}
+.clip-card{min-width:0;display:block;text-decoration:none;color:inherit;border:1px solid #a855f733;border-radius:16px;overflow:hidden;background:#100b18;scroll-snap-align:start;transition:transform .28s,border-color .28s,box-shadow .28s}
+.clip-card:hover{transform:translateY(-5px);border-color:var(--green);box-shadow:0 14px 35px #a855f722,0 0 22px #53fc1810}
+.clip-thumb{height:190px;position:relative;display:grid;place-items:center;overflow:hidden;background:#130c20}
+.clip-thumb:before{content:"";position:absolute;inset:-20%;transition:transform .6s}
+.thumb-one:before{background:radial-gradient(ellipse at 25% 35%,#a855f7a8,transparent 42%),radial-gradient(ellipse at 80% 70%,#53fc1845,transparent 35%),linear-gradient(135deg,#28103d,#09070f)}
+.thumb-two:before{background:radial-gradient(ellipse at 70% 30%,#53fc1870,transparent 42%),radial-gradient(ellipse at 25% 80%,#a855f77a,transparent 38%),linear-gradient(135deg,#10251b,#09070f)}
+.thumb-three:before{background:radial-gradient(ellipse at 50% 45%,#a855f799,transparent 45%),linear-gradient(135deg,#211034,#0b130d)}
+.clip-card:hover .clip-thumb:before{transform:scale(1.13) rotate(3deg)}
+.clip-rank,.clip-duration{position:absolute;top:11px;padding:6px 9px;border-radius:8px;font-size:.65rem;font-weight:900;background:#09070dcc;border:1px solid #ffffff25;color:#fff}
+.clip-rank{left:11px;color:#100b18;background:var(--green)}.clip-duration{right:11px;color:#d8b4fe}
+.clip-play{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;padding-left:3px;background:linear-gradient(135deg,#c084fc,#53fc18);color:#100b18;box-shadow:0 0 0 8px #a855f722,0 0 30px #a855f755;z-index:1;transition:.25s}
+.clip-card:hover .clip-play{transform:scale(1.12);box-shadow:0 0 0 12px #53fc1820,0 0 38px #53fc1880}
+.clip-card-title{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:14px 14px 10px}.clip-card-title b{font-size:.85rem}.clip-card-title span{font-size:.65rem;color:var(--muted);white-space:nowrap}
+.clip-card-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid #a855f722;padding:12px 14px;color:var(--muted);font-size:.63rem}.clip-card-foot strong{color:var(--green);font-size:.63rem}
+.clips-scroll-track{height:6px;border-radius:20px;background:#ffffff0c;margin:5px 2px 16px;overflow:hidden}.clips-scroll-track span{display:block;width:33.333%;height:100%;border-radius:20px;background:linear-gradient(90deg,var(--purple),var(--green));transition:width .2s}
+.all-clips{color:var(--green);font-size:.7rem;font-weight:900;text-decoration:none;letter-spacing:.4px}.all-clips:hover{color:#d8b4fe}
+@media(max-width:760px){.clips-rail{grid-auto-columns:calc((100% - 16px)/2)}.clip-thumb{height:165px}}
+@media(max-width:520px){.clips-panel{padding:15px;border-radius:16px}.clips-panel-head{align-items:flex-start;flex-direction:column}.clips-controls{width:100%;justify-content:flex-end}.clips-status{margin-right:auto}.clips-rail{grid-auto-columns:88%}.clip-thumb{height:190px}}
+
+
+/* Polished neon hover system */
+:where(a,button,[role="button"],.channel,.clip-card,.communitycard,.stat,.precinct,.status-card):focus-visible{outline:2px solid var(--green);outline-offset:4px}
+.navlinks a,.logo,.btn,.mini,.channel,.clip-card,.communitycard,.stat,.status-card,.precinct,.about img{transition:color .25s ease,border-color .3s ease,background .3s ease,box-shadow .3s ease,transform .3s cubic-bezier(.2,.75,.2,1),filter .3s ease}
+.navlinks a{position:relative;padding:9px 0}
+.navlinks a:after{content:"";position:absolute;inset:auto 50% 1px;height:2px;background:linear-gradient(90deg,var(--purple),var(--green));transition:inset .25s ease;box-shadow:0 0 12px var(--purple)}
+.navlinks a:hover{color:var(--green);text-shadow:0 0 14px #53fc1855}
+.navlinks a:hover:after{inset-inline:0}
+.btn,.mini{position:relative;isolation:isolate;overflow:hidden}
+.btn:before,.mini:before{content:"";position:absolute;z-index:-1;inset:0;transform:translateX(-120%) skewX(-20deg);background:linear-gradient(100deg,transparent,#ffffff38,transparent);transition:transform .55s ease}
+.btn:hover:before,.mini:hover:before{transform:translateX(120%) skewX(-20deg)}
+.btn:hover,.mini:hover{border-color:var(--green);color:var(--green);box-shadow:0 0 10px #53fc1830,0 0 28px #a855f744;transform:translateY(-3px) scale(1.025)}
+.btn.gold:hover{color:#09070e;background:linear-gradient(120deg,var(--green),#c084fc);box-shadow:0 0 28px #53fc1866}
+.channel,.clip-card,.communitycard,.stat,.status-card,.precinct{position:relative;overflow:hidden}
+.channel:before,.communitycard:before,.stat:before,.status-card:before,.precinct:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;background:linear-gradient(115deg,transparent 15%,#a855f71a 48%,#53fc1810 60%,transparent 85%);transition:opacity .35s ease}
+.channel:hover:before,.communitycard:hover:before,.stat:hover:before,.status-card:hover:before,.precinct:hover:before{opacity:1}
+.channel:hover,.communitycard:hover{border-color:var(--green);box-shadow:0 12px 34px #a855f733,0 0 22px #53fc1820;transform:translateY(-5px)}
+.channel:hover .channelicon{color:var(--green);border-color:var(--green);box-shadow:0 0 17px #53fc1840;transform:rotate(-5deg) scale(1.06)}
+.channel:hover .arrow,.communitycard:hover .arrow{color:var(--green);transform:translateX(-4px)}
+.clip-card:hover{transform:translateY(-7px) scale(1.012);border-color:var(--green);box-shadow:0 18px 38px #0008,0 0 24px #53fc1822}
+.stat:hover{transform:translateY(-5px);border-color:var(--purple);box-shadow:0 10px 26px #a855f722}
+.stat:hover b{color:var(--green);text-shadow:0 0 18px #53fc1855}
+.about img:hover{transform:translateY(-4px) rotate(.5deg);box-shadow:0 0 28px #a855f755,0 0 42px #53fc1815}
+.precinct:hover,.status-card:hover{border-color:var(--green);box-shadow:0 15px 40px #0008,0 0 25px #a855f722}
+@media(hover:none){.btn:hover,.mini:hover,.channel:hover,.clip-card:hover,.communitycard:hover,.stat:hover{transform:none}}
+
+
+/* BOLTX music + first-visit experience */
+#experienceGate{position:fixed;inset:0;z-index:1000;display:none;place-items:center;padding:18px;background:#05030ddd;backdrop-filter:blur(16px)}
+#experienceGate.open{display:grid}
+.experience-box{width:min(520px,100%);max-height:92vh;overflow:auto;border:1px solid #a855f777;border-radius:22px;padding:24px;background:linear-gradient(145deg,#1a1026,#09070f 75%);box-shadow:0 25px 90px #000b,0 0 45px #a855f722}
+.experience-box h2{font-size:1.35rem;margin:0 0 7px;color:var(--purple)}
+.experience-box>p{color:var(--muted);font-size:.86rem;line-height:1.8;margin:0 0 18px}
+.experience-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.experience-field{display:flex;flex-direction:column;gap:7px;padding:12px;border:1px solid #ffffff18;border-radius:12px;background:#ffffff06}
+.experience-field.full{grid-column:1/-1}.experience-select{width:100%;background:#171020;color:#fff;border:1px solid #51405f;border-radius:9px;padding:11px;font:inherit}
+.experience-field label,.experience-field span{font-size:.78rem;color:#e9dcf5;font-weight:700}
+.experience-field select,.experience-field input[type=file]{width:100%;min-width:0;color:#eee;background:#100b1b;border:1px solid #ffffff2b;border-radius:8px;padding:9px}
+.experience-field input[type=color]{width:100%;height:38px;border:0;background:transparent}
+.experience-actions{display:flex;gap:10px;margin-top:16px}
+.experience-actions button{flex:1}
+#musicDock{position:fixed;z-index:80;bottom:16px;left:16px;width:min(350px,calc(100vw - 32px));padding:13px;border:1px solid #a855f766;border-radius:16px;background:#0b0812ed;backdrop-filter:blur(16px);box-shadow:0 12px 40px #0009}
+.music-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+.music-title{font-size:.76rem;font-weight:900;color:var(--purple)}
+.music-track{font-size:.72rem;color:#e8dff0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:210px}
+.music-controls{display:flex;align-items:center;gap:8px}
+.music-controls button,.music-top button{border:1px solid #ffffff25;border-radius:8px;background:#1b1225;color:#fff;padding:7px 10px}
+.music-controls button:hover,.music-top button:hover{border-color:var(--green)}
+#musicVolume{width:100%;accent-color:var(--green)}
+.music-bottom{display:flex;align-items:center;gap:9px}
+.music-bottom label{font-size:.68rem;color:var(--muted);white-space:nowrap}
+#musicSelect{min-width:120px;max-width:190px;flex:1;background:#171020;color:#fff;border:1px solid #51405f;border-radius:8px;padding:7px;font:inherit;font-size:.72rem;}#musicFiles{display:none}
+#musicDock .music-hint{font-size:.63rem;color:#9f91aa;margin-top:7px;line-height:1.5}
+@media(max-width:520px){.experience-grid{grid-template-columns:1fr}.experience-field.full{grid-column:auto}.experience-box{padding:18px}#musicDock{bottom:10px;left:10px}}
+
+
+/* Settings button stays in the header; its panel is anchored directly beneath it. */
+.navright{flex-shrink:0}.floatcustom{position:static!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;z-index:110!important;width:38px;height:38px;flex:0 0 38px;border-radius:9px;background:#100b1bee;border-color:var(--purple);padding:0}
+.custompanel{position:fixed!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;z-index:1200!important;max-height:calc(100vh - 20px);overflow:auto}
+/* Never leave page content hidden if a browser delays IntersectionObserver callbacks. */
+.will-reveal{opacity:1!important;transform:none!important;filter:none!important}
+#experienceGate{position:fixed!important;inset:0!important;z-index:1000!important;display:none;place-items:center;overflow-y:auto}
+#experienceGate.open{display:grid!important}
+body.experience-locked{overflow:hidden!important}
+
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas><canvas id="mouseTrail"></canvas><div class="scroll-progress" id="scrollProgress"></div>
+<header><div class="wrap nav">
+<a class="logo" href="#home">3LI <span>BOLTX ⚡</span></a>
+<nav class="navlinks"><a href="#home">HOME</a><a href="#channels">CHANNELS</a><a href="#precinct">PRECINCT</a><a href="#about">ABOUT</a><a href="#community">COMMUNITY</a></nav>
+<div class="navright"><a class="btn gold" id="watch" href="https://kick.com/3li_boltx" target="_blank" rel="noopener">▶ WATCH LIVE</a><button class="mini lang" id="lang">EN</button><button class="floatcustom" id="customToggle" title="الإعدادات والتخصيص" aria-label="الإعدادات والتخصيص">⚙</button></div>
+</div></header>
+<main>
+<section class="hero wrap" id="home">
+<div class="hero-orbit" aria-hidden="true"><i class="orbit-ring ring-one"></i><i class="orbit-ring ring-two"></i><i class="orbit-ring ring-three"></i><i class="orbit-core"></i><i class="orbit-dot dot-one"></i><i class="orbit-dot dot-two"></i><i class="orbit-dot dot-three"></i><i class="orbit-dot dot-four"></i></div>
+<div class="hero-glow" aria-hidden="true"></div>
+<div class="avatarframe"><img src="https://files.kick.com/images/user/51195050/profile_image/conversion/c1d26c69-fb44-479e-a0ed-a1d67bd55eb5-fullsize.webp" alt="3LI BOLTX official profile"></div>
+<h1>3LI BOLTX</h1><div class="sub">COMMANDER BOLTX ⚡</div>
+<p class="tagline" id="tagline">صانع محتوى • ستريمر • مجتمع واحد وطاقة لا تنتهي</p>
+<div class="heroactions"><a class="btn gold" href="https://kick.com/3li_boltx" target="_blank" rel="noopener">WATCH ON KICK ↗</a><a class="btn" href="#channels">ALL CHANNELS</a><button class="btn" id="share">SHARE SITE ↗</button></div>
+<div class="socialproof">⚡ WELCOME TO THE BOLTX COMMUNITY ⚡</div>
+</section>
+<section class="status-section wrap" id="status">
+  <div class="status-top"><span class="status-dot"></span><span id="statusRole">حالياً • زعيم العصابة</span></div>
+  <div class="status-card"><div class="status-emblem">✦</div><div>
+    <span class="status-label" id="statusLabel">حالة البث</span>
+    <h2 id="statusTitle">البث غير متاح حالياً</h2>
+    <p id="statusDesc">البث مش شغال حالياً — تابع Kick عشان يوصلك إشعار أول ما يبدأ.</p>
+    <a class="btn gold" id="statusButton" href="https://kick.com/3li_boltx" target="_blank" rel="noopener">تابع على Kick ↗</a>
+  </div></div>
+</section>
+<div class="banner">LEADING THE COMMUNITY ✦ 3LI BOLTX ✦</div>
+<section class="section" id="channels"><div class="wrap"><div class="heading"><div class="kicker">FOLLOW THE OFFICIAL ACCOUNTS</div><h2>EVERY CHANNEL. ONE COMMAND.</h2><div class="goldline"></div><p>تابع كل محتوى 3LI BOLTX من مكان واحد.</p></div>
+<div class="channels" id="channelList"></div>
+<div class="kickbox"><iframe src="https://player.kick.com/3li_boltx" allowfullscreen title="3LI BOLTX Kick stream"></iframe><div class="kickboxfoot"><div><b>🟢 3LI BOLTX — KICK LIVE</b><p>415.3K followers · Official channel</p></div><a class="btn gold" href="https://kick.com/3li_boltx" target="_blank" rel="noopener">OPEN KICK ↗</a></div></div>
+</div></section>
+<section class="section" id="tiktok"><div class="wrap"><div class="heading"><div class="kicker">LATEST VIDEOS • TIKTOK</div><h2>3LI BOLTX ON TIKTOK</h2><div class="goldline"></div><p>أحدث فيديوهات القائد بولتكس من تيك توك.</p></div><div class="tiktok-wrap"><div class="tiktok-head"><b>LATEST ON TIKTOK</b><span>3LI BOLTX · @3li_boltx</span></div>
+<blockquote class="tiktok-embed" cite="https://www.tiktok.com/@3li_boltx" data-unique-id="3li_boltx" data-embed-type="creator" style="max-width:100%;min-width:280px;margin:0 auto"><section><a target="_blank" href="https://www.tiktok.com/@3li_boltx">@3li_boltx</a></section></blockquote>
+</div></div></section>
+<div class="marquee"><span>⚡ BOLTX FAMILY • EVERY STREAM • EVERY MOMENT • LEADING THE COMMUNITY • ⚡ BOLTX FAMILY • EVERY STREAM • EVERY MOMENT • LEADING THE COMMUNITY • </span></div>
+<section class="section" id="precinct"><div class="wrap"><div class="heading"><div class="kicker">ROLEPLAY • ACTION • COMMUNITY</div><h2>COMMANDER BOLTX</h2><div class="goldline"></div><p>لحظات من عالم الألعاب والـ Roleplay.</p></div><div class="precinct"><div class="precinct-scene" role="img" aria-label="BOLTX gang leader roleplay themed scene">
+<div class="scene-beam beam-left"></div><div class="scene-beam beam-right"></div>
+<div class="scene-building"><span>BOLTX</span><b>UNDERWORLD</b><small>GTA ROLEPLAY</small></div>
+<div class="scene-badge">★<small>GANG LEADER</small></div>
+<div class="scene-title"><span>3LI BOLTX</span><b>COMMANDER BOLTX</b><small>THE GANG LEADER • GTA ROLEPLAY</small></div>
+</div><div class="caption">BOLTX — EVERY MOMENT HAS A STORY</div></div></div></section>
+<section class="section" id="about"><div class="wrap"><div class="heading"><div class="kicker">GET TO KNOW THE CREATOR</div><h2>WHO IS 3LI BOLTX?</h2><div class="goldline"></div></div><div class="about"><img src="https://files.kick.com/images/user/51195050/profile_image/conversion/c1d26c69-fb44-479e-a0ed-a1d67bd55eb5-fullsize.webp" alt="3LI BOLTX"><div class="aboutcopy"><h3>3LI BOLTX</h3><p>صانع محتوى وستريمر بيجمع المجتمع على الترفيه واللحظات المميزة. من البثوث المباشرة إلى الفيديوهات القصيرة، الهدف دايماً تقديم محتوى ممتع وبناء مجتمع قوي. أهلاً بيك في عيلة BOLTX! ⚡</p><div class="stats"><div class="stat"><b>415.3K</b><span>KICK FOLLOWERS</span></div><div class="stat"><b>1.5M</b><span>TIKTOK FOLLOWERS</span></div><div class="stat"><b>10+</b><span>CHANNELS</span></div><div class="stat"><b>∞</b><span>COMMUNITY</span></div></div></div></div></div></section>
+<div class="marquee"><span>ONE COMMUNITY • ONE ENERGY • BOLTX FAMILY ⚡ • ONE COMMUNITY • ONE ENERGY • BOLTX FAMILY ⚡ • </span></div>
+<section class="section" id="community"><div class="wrap"><div class="heading"><div class="kicker">BE PART OF THE FAMILY</div><h2>JOIN THE COMMUNITY</h2><div class="goldline"></div><p>انضم للمجتمع وخليك قريب من كل جديد.</p></div><div class="community">
+<a class="communitycard" href="https://discord.com/invite/dVNNnDvQZm" target="_blank" rel="noopener"><div><h3>DISCORD COMMUNITY</h3><p>Join the official Boltx server</p></div><span class="arrow">JOIN ↗</span></a>
+<a class="communitycard" href="https://www.whatsapp.com/channel/0029VbB9LtsJUM2UGof3w52a" target="_blank" rel="noopener"><div><h3>WHATSAPP CHANNEL</h3><p>Follow official updates</p></div><span class="arrow">FOLLOW ↗</span></a>
+</div><div class="heading" style="margin:55px 0 0"><p>See you in the next stream.</p><a class="btn gold" href="https://kick.com/3li_boltx" target="_blank" rel="noopener">WATCH THE NEXT STREAM ↗</a></div></div></section>
+</main><footer>© 2026 3LI BOLTX ⚡ · LEADING THE COMMUNITY</footer>
+
+<aside class="custompanel" id="customPanel"><h3>✦ CUSTOMIZE YOUR EXPERIENCE</h3>
+<div class="field"><span>Purple accent</span><input type="color" id="purplePick" value="#a855f7"></div>
+<div class="field"><span>Green accent</span><input type="color" id="greenPick" value="#53fc18"></div>
+<div class="field"><span>Particles</span><select id="particleLevel"><option value="low">Low</option><option value="mid" selected>Mid</option><option value="high">High</option></select></div>
+<div class="field"><span>Sound Effects (SFX)</span><select id="sfxMode"><option value="off">Off</option><option value="hover">Hover</option><option value="full">Full</option></select></div>
+<button class="btn" id="reset" style="width:100%;margin-top:12px">RESET DEFAULTS</button></aside>
+<div class="modal" id="liveModal"><div class="modalbox"><div class="modalhead"><b>⚡ 3LI BOLTX — LIVE</b><button id="closeLive">×</button></div><iframe src="https://player.kick.com/3li_boltx" allowfullscreen title="Kick live"></iframe><a class="btn gold" href="https://kick.com/3li_boltx" target="_blank" rel="noopener">OPEN KICK ↗</a></div></div>
+<div class="toast" id="toast">Copied!</div>
+
+<div id="experienceGate" class="open" role="dialog" aria-modal="true" aria-labelledby="experienceTitle">
+ <div class="experience-box">
+  <h2 id="experienceTitle">⚡ SET UP YOUR BOLTX EXPERIENCE</h2>
+  <p>Choose your site colors and effects quality. You can change these settings later from the ⚙ button.</p>
+  <div class="experience-grid">
+   <div class="experience-field"><label for="startPurple">Primary color</label><input id="startPurple" type="color" value="#a855f7"></div>
+   <div class="experience-field"><label for="startGreen">Secondary color</label><input id="startGreen" type="color" value="#53fc18"></div>
+   <div class="experience-field full"><label for="startQuality">Effects quality</label><select id="startQuality"><option value="low">Low — Faster performance</option><option value="mid" selected>Balanced</option><option value="high">High — More effects</option></select></div>
+   <div class="experience-field full"><label for="startSfx">Sound effects (SFX)</label><select id="startSfx"><option value="off">Off</option><option value="hover" selected>On hover</option><option value="full">Hover + Click</option></select></div>
+   <div class="experience-field full"><label for="startTrack">Choose Song</label><select id="startTrack" class="experience-select"></select></div>
+   <div class="experience-field full"><label for="startSongs">Add Your Own Songs</label><input id="startSongs" type="file" accept="audio/*" multiple></div>
+  </div>
+  <div class="experience-actions"><button class="btn gold" id="startExperience">START EXPERIENCE ⚡</button><button class="btn" id="skipExperience">ENTER WITHOUT MUSIC</button></div>
+ </div>
+</div>
+<div id="musicDock" aria-label="Background music player">
+ <div class="music-top"><span class="music-title">♫ BOLTX MUSIC</span><span class="music-track" id="musicTrackName">Choose a song</span></div>
+ <div class="music-controls">
+  <button id="musicPrev" title="Previous">⏮</button><button id="musicPlay" title="Play / Pause">▶</button><button id="musicNext" title="Next">⏭</button>
+  <select id="musicSelect" aria-label="Choose a song" title="Choose a song"></select>
+  <button id="musicChoose" title="Add your own music">＋ ADD</button>
+  <input id="musicFiles" type="file" accept="audio/*" multiple>
+ </div>
+ <div class="music-bottom"><label for="musicVolume">Volume</label><input id="musicVolume" type="range" min="0" max="1" step=".01" value=".35"><span id="musicVolumeValue">35%</span></div>
+ <div class="music-hint">8 songs are included. Choose a track from the list; playback starts after your first click because of browser autoplay rules.</div>
+ <audio id="backgroundMusic" preload="none"></audio>
+</div>
+
+<script>
+const accounts=[
+['KICK','415.3K FOLLOWERS','https://kick.com/3li_boltx','K'],
+['YOUTUBE MAIN','MAIN CHANNEL','https://www.youtube.com/3liboltx','▶'],
+['LIVE CHANNEL','LIVE CONTENT','https://www.youtube.com/@liveboltx','LIVE'],
+['SHORTS CHANNEL','SHORT VIDEOS','https://www.youtube.com/boltxshorts','S'],
+['FOOTBALL CHANNEL','FOOTBALL CONTENT','https://www.youtube.com/@alibusquets','⚽'],
+['TIKTOK OFFICIAL','1.5M FOLLOWERS','https://www.tiktok.com/@3li_boltx','♪'],
+['TIKTOK 2','MORE VIDEOS','https://www.tiktok.com/@liveboltx','♪'],
+['INSTAGRAM OFFICIAL','OFFICIAL PROFILE','https://www.instagram.com/3li_boltx/','◎'],
+['INSTAGRAM 2','SECOND PROFILE','https://www.instagram.com/liveboltx/','◎']
+];
+document.getElementById('channelList').innerHTML=accounts.map(a=>`<a class="channel" href="${a[2]}" target="_blank" rel="noopener"><span class="channelleft"><span class="channelicon">${a[3]}</span><span><b>${a[0]}</b><small>${a[1]}</small></span></span><span class="arrow">↗</span></a>`).join('');
+const $=id=>document.getElementById(id);
+$('closeLive').onclick=()=>$('liveModal').classList.remove('open');
+$('liveModal').onclick=e=>{if(e.target===$('liveModal'))$('liveModal').classList.remove('open')};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('liveModal').classList.remove('open')});
+$('customToggle').onclick=()=>{const panel=$('customPanel'),btn=$('customToggle');panel.classList.toggle('open');if(panel.classList.contains('open')){const r=btn.getBoundingClientRect();const right=Math.max(12,window.innerWidth-r.right);const top=Math.min(r.bottom+8,Math.max(12,window.innerHeight-panel.offsetHeight-12));panel.style.setProperty('right',right+'px','important');panel.style.setProperty('top',top+'px','important');panel.style.setProperty('left','auto','important');}};window.addEventListener('resize',()=>{const panel=$('customPanel');if(panel.classList.contains('open')){const r=$('customToggle').getBoundingClientRect();panel.style.setProperty('right',Math.max(12,window.innerWidth-r.right)+'px','important');panel.style.setProperty('top',Math.min(r.bottom+8,Math.max(12,window.innerHeight-panel.offsetHeight-12))+'px','important');}});
+$('purplePick').oninput=e=>document.documentElement.style.setProperty('--purple',e.target.value);
+$('greenPick').oninput=e=>document.documentElement.style.setProperty('--green',e.target.value);
+$('reset').onclick=()=>{$('purplePick').value='#a855f7';$('greenPick').value='#53fc18';$('particleLevel').value='mid';$('sfxMode').value='off';$('startSfx').value='off';document.documentElement.style.setProperty('--purple','#a855f7');document.documentElement.style.setProperty('--green','#53fc18');initStars()};
+$('share').onclick=async()=>{try{if(navigator.share)await navigator.share({title:'3LI BOLTX',url:location.href});else{await navigator.clipboard.writeText(location.href);notify('SITE LINK COPIED')}}catch(e){}};
+function notify(t){$('toast').textContent=t;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),2100)}
+let english=true;
+const langText={
+  ar:{nav:['الرئيسية','القنوات','الرول بلاي','من أنا','المجتمع'],watch:'▶ شاهد البث',heroSub:'صانع محتوى • ستريمر • مجتمع واحد وطاقة لا تنتهي',heroBtn:'شاهد على Kick ↗',all:'كل القنوات',share:'مشاركة الموقع ↗',welcome:'⚡ أهلاً بيك في مجتمع BOLTX ⚡',statusRole:'حالياً • زعيم العصابة',statusLabel:'حالة البث',statusTitle:'البث غير متاح حالياً',statusDesc:'البث مش شغال حالياً — تابع Kick عشان يوصلك إشعار أول ما يبدأ.',statusButton:'تابع على Kick ↗',channelsK:'تابع الحسابات الرسمية',channelsH:'كل قنواتك في مكان واحد.',channelsP:'تابع كل محتوى 3LI BOLTX من مكان واحد.',clipsK:'أفضل اللحظات',clipsH:'المقاطع واللحظات المميزة',clipsP:'اختار الكليب واضغط عليه عشان تشاهده على Kick.',tiktok:'أحدث فيديوهات TikTok',precinctK:'تمثيل أدوار • أكشن • مجتمع',precinctH:'القائد بولتكس',precinctP:'لحظات من عالم الألعاب والـ Roleplay.',aboutK:'تعرف على صانع المحتوى',aboutH:'مين هو 3LI BOLTX؟',aboutP:'صانع محتوى وستريمر بيجمع المجتمع على الترفيه واللحظات المميزة. من البثوث المباشرة إلى الفيديوهات القصيرة، الهدف دايماً تقديم محتوى ممتع وبناء مجتمع قوي. أهلاً بيك في عيلة BOLTX! ⚡',communityK:'كن جزءاً من العائلة',communityH:'انضم للمجتمع',communityP:'انضم للمجتمع وخليك قريب من كل جديد.',discord:'مجتمع Discord',discordP:'انضم إلى سيرفر BOLTX الرسمي',join:'انضم ↗',whatsapp:'قناة WhatsApp',whatsappP:'تابع آخر التحديثات الرسمية',follow:'تابع ↗',next:'نشوفك في البث الجاي.',nextBtn:'شاهد البث القادم ↗'},
+  en:{nav:['HOME','CHANNELS','PRECINCT','ABOUT','COMMUNITY'],watch:'▶ WATCH LIVE',heroSub:'Streamer • Creator • One community, endless energy',heroBtn:'WATCH ON KICK ↗',all:'ALL CHANNELS',share:'SHARE SITE ↗',welcome:'⚡ WELCOME TO THE BOLTX COMMUNITY ⚡',statusRole:'GTA ROLEPLAY • GANG LEADER',statusLabel:'STREAM STATUS',statusTitle:'OFF DUTY RIGHT NOW',statusDesc:'The stream is currently offline — follow on Kick to get notified when it goes live.',statusButton:'FOLLOW ON KICK ↗',channelsK:'FOLLOW THE OFFICIAL ACCOUNTS',channelsH:'EVERY CHANNEL. ONE COMMAND.',channelsP:'Follow all 3LI BOLTX content from one place.',clipsK:'THE BEST MOMENTS',clipsH:'CLIPS & HIGHLIGHTS',clipsP:'Choose a clip to open and watch it on Kick.',tiktok:'LATEST ON TIKTOK',precinctK:'ROLEPLAY • ACTION • COMMUNITY',precinctH:'COMMANDER BOLTX',precinctP:'Moments from the gaming and roleplay world.',aboutK:'GET TO KNOW THE CREATOR',aboutH:'WHO IS 3LI BOLTX?',aboutP:'A creator and streamer bringing people together through entertainment and memorable moments. From live streams to short videos, the goal is always to create fun content and build a strong community. Welcome to the BOLTX family! ⚡',communityK:'BE PART OF THE FAMILY',communityH:'JOIN THE COMMUNITY',communityP:'Join the community and stay close to every update.',discord:'DISCORD COMMUNITY',discordP:'Join the official Boltx server',join:'JOIN ↗',whatsapp:'WHATSAPP CHANNEL',whatsappP:'Follow official updates',follow:'FOLLOW ↗',next:'See you on the next stream.',nextBtn:'WATCH THE NEXT STREAM ↗'}
+};
+function setLanguage(){
+ const t=english?langText.en:langText.ar;
+ $('lang').textContent=english?'عربي':'EN';
+ document.documentElement.dir=english?'ltr':'rtl';document.documentElement.lang=english?'en':'ar';
+ $('watch').textContent=t.watch;$('tagline').textContent=t.heroSub;
+ const heroLinks=document.querySelectorAll('.heroactions a,.heroactions button');heroLinks[0].textContent=t.heroBtn;heroLinks[1].textContent=t.all;heroLinks[2].textContent=t.share;
+ document.querySelector('.socialproof').textContent=t.welcome;
+ ['statusRole','statusLabel','statusTitle','statusDesc','statusButton'].forEach((id)=>$(id).textContent=t[id]);
+ const nav=document.querySelectorAll('.navlinks a');t.nav.forEach((v,i)=>{if(nav[i])nav[i].textContent=v});
+ const set=(sel,val)=>{const el=document.querySelector(sel);if(el)el.textContent=val};
+ set('#channels .kicker',t.channelsK);set('#channels h2',t.channelsH);set('#channels .heading p',t.channelsP);
+ set('#clips .kicker',t.clipsK);set('#clips h2',t.clipsH);set('#clips .heading p',t.clipsP);
+ set('.tiktok-head b',t.tiktok);
+ set('#precinct .kicker',t.precinctK);set('#precinct h2',t.precinctH);set('#precinct .heading p',t.precinctP);
+ set('#about .kicker',t.aboutK);set('#about h2',t.aboutH);set('.aboutcopy p',t.aboutP);
+ set('#community .kicker',t.communityK);set('#community h2',t.communityH);set('#community .heading p',t.communityP);
+ const cards=document.querySelectorAll('.communitycard');if(cards[0]){cards[0].querySelector('h3').textContent=t.discord;cards[0].querySelector('p').textContent=t.discordP;cards[0].querySelector('.arrow').textContent=t.join}
+ if(cards[1]){cards[1].querySelector('h3').textContent=t.whatsapp;cards[1].querySelector('p').textContent=t.whatsappP;cards[1].querySelector('.arrow').textContent=t.follow}
+ const last=document.querySelector('#community .heading:last-child p');if(last)last.textContent=t.next;
+ const lastBtn=document.querySelector('#community .heading:last-child .btn');if(lastBtn)lastBtn.textContent=t.nextBtn;
+}
+$('lang').onclick=()=>{english=!english;setLanguage()};
+setLanguage();
+let ac;
+function playSfx(kind){
+ const mode=$('sfxMode')?.value||'off';
+ if(mode==='off'||(kind==='click'&&mode!=='full'))return;
+ try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();const o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=kind==='click'?820:640;g.gain.setValueAtTime(.018,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+.055);o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+.06)}catch(e){}
+}
+document.addEventListener('pointerover',e=>{if(e.target.closest('a,button'))playSfx('hover')});
+document.addEventListener('click',e=>{if(e.target.closest('a,button'))playSfx('click')});
+const c=$('stars'),x=c.getContext('2d');let W,H,stars=[],mouse={x:-500,y:-500};
+function initStars(){W=c.width=innerWidth;H=c.height=innerHeight;c.style.width=W+'px';c.style.height=H+'px';let n=$('particleLevel').value==='low'?40:$('particleLevel').value==='high'?150:85;stars=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.7+.3,vx:(Math.random()-.5)*.24,vy:Math.random()*.34+.06,a:Math.random()*.65+.2,green:Math.random()>.91}))}
+addEventListener('resize',initStars);addEventListener('pointermove',e=>mouse={x:e.clientX,y:e.clientY});$('particleLevel').onchange=initStars;initStars();
+function draw(){x.clearRect(0,0,W,H);for(let p of stars){let dx=p.x-mouse.x,dy=p.y-mouse.y,d=Math.hypot(dx,dy);if(d<100&&d>0){p.x+=dx/d*.18;p.y+=dy/d*.18}p.x+=p.vx;p.y+=p.vy;if(p.y>H+5){p.y=-5;p.x=Math.random()*W}if(p.x<0)p.x=W;if(p.x>W)p.x=0;x.globalAlpha=p.a;x.fillStyle=p.green?'#53FC18':'#a855f7';x.beginPath();x.arc(p.x,p.y,p.r,0,Math.PI*2);x.fill()}x.globalAlpha=1;requestAnimationFrame(draw)}draw();
+
+// TikTok's official embed script (profile feed; availability depends on TikTok/browser policy).
+(function(){var s=document.createElement('script');s.async=true;s.src='https://www.tiktok.com/embed.js';document.body.appendChild(s)})();
+const trailCanvas=document.getElementById('mouseTrail'),trailCtx=trailCanvas.getContext('2d');
+let trailW=0,trailH=0,trail=[],pointer={x:-500,y:-500},lastTrail=0;
+function resizeTrail(){trailW=trailCanvas.width=innerWidth*devicePixelRatio;trailH=trailCanvas.height=innerHeight*devicePixelRatio;trailCanvas.style.width=innerWidth+'px';trailCanvas.style.height=innerHeight+'px';trailCtx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0)}
+addEventListener('resize',resizeTrail);resizeTrail();
+addEventListener('pointermove',e=>{pointer={x:e.clientX,y:e.clientY};let now=performance.now();if(now-lastTrail>12){trail.push({x:pointer.x,y:pointer.y,life:1,r:Math.random()*3+1,vx:(Math.random()-.5)*1.2,vy:(Math.random()-.5)*1.2});lastTrail=now}});
+function animateTrail(){trailCtx.clearRect(0,0,innerWidth,innerHeight);let mode=document.getElementById('particleLevel')?.value||'mid';let max=mode==='low'?18:mode==='high'?70:38;
+while(trail.length>max)trail.shift();
+for(let i=trail.length-1;i>=0;i--){let p=trail[i];p.life-=mode==='low'?.055:.027;p.x+=p.vx;p.y+=p.vy;p.vx*=.97;p.vy*=.97;if(p.life<=0){trail.splice(i,1);continue}
+trailCtx.globalAlpha=Math.max(0,p.life);trailCtx.fillStyle=i%4===0?'#53FC18':'#c084fc';trailCtx.shadowBlur=15;trailCtx.shadowColor=trailCtx.fillStyle;trailCtx.beginPath();trailCtx.arc(p.x,p.y,p.r*p.life,0,Math.PI*2);trailCtx.fill()}
+trailCtx.globalAlpha=1;trailCtx.shadowBlur=0;
+if(pointer.x>-400){let g=trailCtx.createRadialGradient(pointer.x,pointer.y,0,pointer.x,pointer.y,18);g.addColorStop(0,'#53FC1855');g.addColorStop(1,'#a855f700');trailCtx.fillStyle=g;trailCtx.beginPath();trailCtx.arc(pointer.x,pointer.y,18,0,Math.PI*2);trailCtx.fill()}
+requestAnimationFrame(animateTrail)}
+animateTrail();
+
+// Scroll reveal, progress bar and subtle perspective interaction.
+const revealTargets=document.querySelectorAll('.section .heading,.channel,.clip-embed,.clip-card,.stat,.precinct,.about,.communitycard,.status-card,.kickbox,.banner,.marquee');
+revealTargets.forEach((el,i)=>{el.classList.add('will-reveal');if(el.matches('.channel,.clip-embed,.clip-card,.stat,.communitycard'))el.style.transitionDelay=(i%5)*65+'ms'});
+if('IntersectionObserver' in window){
+ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+  if(entry.isIntersecting){entry.target.classList.add('is-visible');revealObserver.unobserve(entry.target)}
+ }),{threshold:.12,rootMargin:'0px 0px -35px 0px'});
+ revealTargets.forEach(el=>revealObserver.observe(el));
+}else{revealTargets.forEach(el=>el.classList.add('is-visible'))}
+const progressBar=document.getElementById('scrollProgress');
+function updateScrollProgress(){const max=document.documentElement.scrollHeight-innerHeight;progressBar.style.width=(max>0?(scrollY/max)*100:0)+'%'}
+addEventListener('scroll',updateScrollProgress,{passive:true});updateScrollProgress();
+document.querySelectorAll('.channel,.clip-embed,.clip-card,.communitycard,.stat').forEach(card=>{
+ card.addEventListener('pointermove',e=>{
+  if(innerWidth<800)return;
+  const r=card.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;
+  card.style.transform=`perspective(850px) rotateY(${px*3}deg) rotateX(${-py*3}deg) translateY(-4px)`;
+ });
+ card.addEventListener('pointerleave',()=>card.style.transform='');
+});
+
+</script>
+<script>
+
+const clipsRail=document.getElementById('clipsRail');
+if(clipsRail){
+ const clipStep=()=>{const card=clipsRail.querySelector('.clip-card');return card?card.getBoundingClientRect().width+16:320};
+ document.getElementById('clipsPrev')?.addEventListener('click',()=>clipsRail.scrollBy({left:-clipStep(),behavior:'smooth'}));
+ document.getElementById('clipsNext')?.addEventListener('click',()=>clipsRail.scrollBy({left:clipStep(),behavior:'smooth'}));
+ const track=document.querySelector('.clips-scroll-track span');
+ const updateClipTrack=()=>{const max=clipsRail.scrollWidth-clipsRail.clientWidth;const pct=max>0?Math.max(18,(clipsRail.clientWidth/clipsRail.scrollWidth)*100):100;track.style.width=pct+'%';track.style.marginLeft=(max>0?(clipsRail.scrollLeft/max)*(100-pct):0)+'%';};
+ clipsRail.addEventListener('scroll',updateClipTrack,{passive:true});window.addEventListener('resize',updateClipTrack);updateClipTrack();
+}
+
+</script>
+<script>
+
+// BOLTX start-up preferences and background music player.
+(()=>{
+ const byId=id=>document.getElementById(id);
+ const audio=byId('backgroundMusic'), gate=byId('experienceGate');
+ let tracks=[{"name":"روح الفريق — Marwan Pablo","url":"track01.mp3"},{"name":"Track 2","url":"track02.mp3"},{"name":"الوقت الضايع — Lege-C","url":"track03.mp3"},{"name":"عالم كدابة — Lege-C","url":"track04.mp3"},{"name":"النية — Lege-C","url":"track05.mp3"},{"name":"Track 6","url":"track06.mp3"},{"name":"ديناميت - مع مولوتوف — Marwan Pablo","url":"track07.mp3"},{"name":"KAYAN – 10 MONTHS — KAYAN","url":"track08.mp3"}], trackIndex=0, currentObjectUrl=null;
+ const saved=(()=>{
+  try{return JSON.parse(localStorage.getItem('boltxExperience')||'{}')}catch(e){return {}}
+ })();
+ function applyColors(purple,green){
+  if(purple)document.documentElement.style.setProperty('--purple',purple);
+  if(green)document.documentElement.style.setProperty('--green',green);
+  if(byId('purplePick'))byId('purplePick').value=purple||'#a855f7';
+  if(byId('greenPick'))byId('greenPick').value=green||'#53fc18';
+  byId('startPurple').value=purple||'#a855f7';
+  byId('startGreen').value=green||'#53fc18';
+ }
+ function applyQuality(q){
+  const quality=['low','mid','high'].includes(q)?q:'mid';
+  byId('particleLevel').value=quality;
+  byId('startQuality').value=quality;
+  if(typeof initStars==='function')initStars();
+  try{localStorage.setItem('boltxExperience',JSON.stringify({...saved,purple:byId('startPurple').value,green:byId('startGreen').value,quality}))}catch(e){}
+ }
+ function applySfx(mode){
+  const value=['off','hover','full'].includes(mode)?mode:'hover';
+  byId('startSfx').value=value;
+  byId('sfxMode').value=value;
+ }
+ function savePrefs(){
+  try{localStorage.setItem('boltxExperience',JSON.stringify({purple:byId('startPurple').value,green:byId('startGreen').value,quality:byId('startQuality').value,sfx:byId('startSfx').value}))}catch(e){}
+ }
+ function populateStartTrackSelect(){
+  const select=byId('startTrack');
+  if(!select)return;
+  select.innerHTML=tracks.map((t,i)=>`<option value="${i}">${t.name}</option>`).join('');
+  select.value=String(trackIndex);
+ }
+ function loadFiles(fileList){
+  const files=Array.from(fileList||[]).filter(f=>f.type.startsWith('audio/'));
+  if(!files.length)return;
+  tracks=files.map(f=>({name:f.name,file:f}));trackIndex=0;playTrack(false);
+  byId('musicTrackName').textContent=tracks[0].name;populateMusicSelect();populateStartTrackSelect();
+ }
+ function playTrack(autoplay=true){
+  if(!tracks.length)return;
+  if(currentObjectUrl){URL.revokeObjectURL(currentObjectUrl);currentObjectUrl=null;}
+  const track=tracks[trackIndex];
+  audio.src=track.file?(currentObjectUrl=URL.createObjectURL(track.file)):track.url;
+  audio.volume=Number(byId('musicVolume').value);
+  byId('musicTrackName').textContent=track.name;
+  if(byId('musicSelect'))byId('musicSelect').value=String(trackIndex);
+  byId('musicPlay').textContent='▶';
+  if(autoplay)audio.play().then(()=>byId('musicPlay').textContent='❚❚').catch(()=>{});
+ }
+ function populateMusicSelect(){
+  const select=byId('musicSelect');
+  if(!select)return;
+  select.innerHTML=tracks.map((t,i)=>`<option value="${i}">${t.name}</option>`).join('');
+  select.value=String(trackIndex);
+ }
+ populateMusicSelect();populateStartTrackSelect();
+ if(tracks.length)byId('musicTrackName').textContent=tracks[0].name;
+ function nextTrack(){if(!tracks.length)return;trackIndex=(trackIndex+1)%tracks.length;playTrack(true);populateMusicSelect();populateStartTrackSelect()}
+ function prevTrack(){if(!tracks.length)return;trackIndex=(trackIndex-1+tracks.length)%tracks.length;playTrack(true);populateMusicSelect();populateStartTrackSelect()}
+ byId('musicSelect').addEventListener('change',e=>{trackIndex=Number(e.target.value)||0;byId('startTrack').value=String(trackIndex);playTrack(true)});
+ byId('startTrack').addEventListener('change',e=>{trackIndex=Number(e.target.value)||0;byId('musicSelect').value=String(trackIndex);byId('musicTrackName').textContent=tracks[trackIndex].name;});
+ byId('musicFiles').addEventListener('change',e=>loadFiles(e.target.files));
+ byId('startSongs').addEventListener('change',e=>loadFiles(e.target.files));
+ byId('musicChoose').addEventListener('click',()=>byId('musicFiles').click());
+ byId('musicNext').addEventListener('click',nextTrack);
+ byId('musicPrev').addEventListener('click',prevTrack);
+ byId('musicPlay').addEventListener('click',()=>{
+  if(!tracks.length){byId('musicFiles').click();return}
+  if(audio.paused)audio.play().then(()=>byId('musicPlay').textContent='❚❚').catch(()=>{});
+  else{audio.pause();byId('musicPlay').textContent='▶'}
+ });
+ audio.addEventListener('ended',nextTrack);
+ audio.addEventListener('play',()=>byId('musicPlay').textContent='❚❚');
+ audio.addEventListener('pause',()=>byId('musicPlay').textContent='▶');
+ byId('musicVolume').addEventListener('input',e=>{
+  audio.volume=Number(e.target.value);
+  byId('musicVolumeValue').textContent=Math.round(audio.volume*100)+'%';
+ });
+ byId('startPurple').addEventListener('input',e=>applyColors(e.target.value,byId('startGreen').value));
+ byId('startGreen').addEventListener('input',e=>applyColors(byId('startPurple').value,e.target.value));
+ byId('startQuality').addEventListener('change',e=>applyQuality(e.target.value));
+ byId('startSfx').addEventListener('change',e=>applySfx(e.target.value));
+ byId('sfxMode').addEventListener('change',e=>applySfx(e.target.value));
+ byId('startExperience').addEventListener('click',()=>{
+  applyColors(byId('startPurple').value,byId('startGreen').value);
+  applyQuality(byId('startQuality').value);applySfx(byId('startSfx').value);savePrefs();
+  trackIndex=Number(byId('startTrack').value)||0;populateMusicSelect();
+  gate.classList.remove('open');document.body.classList.remove('experience-locked');
+  if(tracks.length){playTrack(true);}
+ });
+ byId('skipExperience').addEventListener('click',()=>{
+  applyColors(byId('startPurple').value,byId('startGreen').value);
+  applyQuality(byId('startQuality').value);applySfx(byId('startSfx').value);savePrefs();gate.classList.remove('open');document.body.classList.remove('experience-locked');
+ });
+ // Keep the existing customization panel and the new start screen in sync.
+ if(saved.purple||saved.green)applyColors(saved.purple,saved.green);
+ if(saved.quality)applyQuality(saved.quality);if(saved.sfx)applySfx(saved.sfx);
+ const oldReset=byId('reset').onclick;
+ byId('reset').addEventListener('click',()=>{
+  applyColors('#a855f7','#53fc18');applyQuality('mid');applySfx('off');savePrefs();
+ });
+ // The welcome chooser appears on each fresh visit; preferences remain saved.
+ gate.classList.add('open');document.body.classList.add('experience-locked');
+})();
+
+</script>
+</body></html>
